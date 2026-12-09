@@ -62,7 +62,7 @@
     ],
     "status": {
       "zh": "方案讨论与前期设计；形成可核验的上线运行结果。",
-      "en": "Preliminary design and discussion; no verified production deployment result."
+      "en": "Preliminary design and discussion; making verified production deployment result."
     },
     "link": "",
     "metrics": []
