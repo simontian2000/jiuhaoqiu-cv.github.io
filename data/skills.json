@@ -1,0 +1,75 @@
+[
+  {
+    "id": "supply-chain",
+    "order": 1,
+    "visible": true,
+    "category": {
+      "zh": "供应链与关务",
+      "en": "Supply Chain & Customs"
+    },
+    "items": [
+      {
+        "zh": "出口单证审核与通关协同",
+        "en": "Export documentation review and clearance coordination"
+      },
+      {
+        "zh": "服务商协同、异常分析与流程梳理",
+        "en": "Service-provider coordination, exception analysis and workflow mapping"
+      },
+      {
+        "zh": "SOP 编制与业务标准化",
+        "en": "SOP development and process standardization"
+      }
+    ]
+  },
+  {
+    "id": "data",
+    "order": 2,
+    "visible": true,
+    "category": {
+      "zh": "数据分析与自动化",
+      "en": "Data Analysis & Automation"
+    },
+    "items": [
+      {
+        "zh": "Excel：能独立完成常用数据处理、公式及多表联动",
+        "en": "Excel: independent use for data processing, formulas and linked worksheets"
+      },
+      {
+        "zh": "SPSS / Stata：能独立完成统计分析",
+        "en": "SPSS / Stata: independent statistical analysis"
+      },
+      {
+        "zh": "Python：基础应用；GitHub Actions、Webhook 与 AI 辅助代码编写",
+        "en": "Python: basic applications; GitHub Actions, webhooks and AI-assisted coding"
+      },
+      {
+        "zh": "FlexSim：接触过；Adobe：能独立完成常用操作",
+        "en": "FlexSim: introductory exposure; Adobe tools: independent use for common tasks"
+      }
+    ]
+  },
+  {
+    "id": "engineering",
+    "order": 3,
+    "visible": true,
+    "category": {
+      "zh": "工程与项目",
+      "en": "Engineering & Projects"
+    },
+    "items": [
+      {
+        "zh": "AutoCAD 土建绘图（项目应用）",
+        "en": "AutoCAD civil drawings (project use)"
+      },
+      {
+        "zh": "甘特图进度跟踪、现场协调与物料盘点",
+        "en": "Gantt-chart schedule tracking, site coordination and material inventory"
+      },
+      {
+        "zh": "视频剪辑与多媒体内容制作",
+        "en": "Video editing and multimedia content production"
+      }
+    ]
+  }
+]

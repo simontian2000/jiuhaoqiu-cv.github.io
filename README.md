@@ -1,45 +1,70 @@
-# 九号球 / No.⑨ — Personal CV
+# 九号球 / NO.9 — Modular CV Website
 
-A minimal, bilingual (Chinese / English) CV website for GitHub Pages.
+This is a bilingual, data-driven static CV site for GitHub Pages.
 
 ## Repository
 
 `simontian2000/jiuhaoqiu-cv.github.io`
 
-## Expected GitHub Pages URL
+## Expected Pages URL
 
 `https://simontian2000.github.io/jiuhaoqiu-cv.github.io/`
 
 ## Project structure
 
 ```text
-jiuhaoqiu-cv/
+jiuhaoqiu-cv-v2.1/
 ├── index.html
+├── data/
+│   ├── profile.json
+│   ├── experience.json
+│   ├── projects.json
+│   ├── education.json
+│   └── skills.json
+├── i18n/
+│   ├── zh-CN.json
+│   └── en.json
 ├── assets/
-│   ├── css/
-│   │   └── style.css
-│   └── js/
-│       └── main.js
-├── .nojekyll
+│   ├── css/style.css
+│   └── js/main.js
+├── CONTENT-GUIDE.md
 ├── README.md
-└── DEPLOY.txt
+├── DEPLOY.txt
+└── .nojekyll
 ```
 
-## Where to edit
+## Edit content without touching HTML/CSS/JavaScript
 
-- CV text and sections: `index.html`
-- Colors, typography, spacing, responsive layout and print styles: `assets/css/style.css`
-- Chinese / English switching and print button behavior: `assets/js/main.js`
+- Personal name, role, summary, links and top metrics: `data/profile.json`
+- Work history: `data/experience.json`
+- Projects and project status: `data/projects.json`
+- Education: `data/education.json`
+- Skills: `data/skills.json`
+- Interface labels and navigation: `i18n/zh-CN.json` and `i18n/en.json`
+- Visual design: `assets/css/style.css`
+- Rendering and language-switch behavior: `assets/js/main.js`
 
-## Deploy
+Most text fields use this format:
 
-1. Open https://github.com/simontian2000/jiuhaoqiu-cv.github.io
-2. Upload the contents of this package to the repository root, preserving the `assets/css/` and `assets/js/` folders.
-3. Commit the files to the `main` branch.
-4. Open **Settings → Pages**.
-5. Choose **Deploy from a branch**, select `main` and `/(root)`, then save.
-6. Wait for GitHub Pages to finish publishing.
+```json
+{
+  "zh": "中文内容",
+  "en": "English content"
+}
+```
 
-The asset references are relative paths, so they work under the project-site subpath.
+Update both language values together. JSON syntax must remain valid: use double quotes, commas between fields, and no trailing comma after the last item.
 
-Public identity: **九号球 / No.⑨**.
+## Visibility and ordering
+
+Most work, project, education and skill entries support:
+- `"visible": true` to show an entry, or `"visible": false` to hide it.
+- `"order": 1` to control its display order (smaller numbers appear first).
+
+To add a project, append another object to `data/projects.json`, assign a unique `id`, `order`, and `visible`, and provide Chinese and English text.
+
+## Deployment
+
+Upload the contents of this package to the repository root while preserving every folder. In GitHub, open **Settings → Pages**, select **Deploy from a branch**, choose `main` and `/(root)`, and save.
+
+All CSS, JS and JSON references are relative paths and support the GitHub Pages project subpath.

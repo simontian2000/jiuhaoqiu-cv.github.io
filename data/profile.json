@@ -1,0 +1,77 @@
+{
+  "name": {
+    "zh": "九号球",
+    "en": "NO.9"
+  },
+  "alternateName": {
+    "zh": "NO.9",
+    "en": "九号球"
+  },
+  "eyebrow": {
+    "zh": "个人职业档案 · CURRICULUM VITAE",
+    "en": "PROFESSIONAL PROFILE · CURRICULUM VITAE"
+  },
+  "role": {
+    "zh": "供应链管理 · 国际关务 · 流程优化与数字化",
+    "en": "Supply Chain · Customs Operations · Process Improvement & Digitalization"
+  },
+  "location": {
+    "zh": "中国 · 深圳",
+    "en": "Shenzhen, China"
+  },
+  "summary": {
+    "zh": "中国科学技术大学物流工程与管理硕士，吉林大学物流管理、金融学双学士。具备大型通信企业出口关务、服务商协同及业务流程改善经验，参与智慧仓储解决方案、工程招投标与项目交付，并持续开展数据自动化实践。",
+    "en": "Master's graduate in Logistics Engineering and Management from the University of Science and Technology of China, with dual bachelor's degrees in Logistics Management and Finance from Jilin University. Experienced in export customs operations, service-provider coordination and process improvement, with project exposure in smart warehousing, engineering bids and delivery, alongside practical data-automation work."
+  },
+  "links": [
+    {
+      "label": {
+        "zh": "GitHub 主页",
+        "en": "GitHub profile"
+      },
+      "url": "https://github.com/simontian2000"
+    },
+    {
+      "label": {
+        "zh": "CV 项目仓库",
+        "en": "CV repository"
+      },
+      "url": "https://github.com/simontian2000/jiuhaoqiu-cv.github.io"
+    }
+  ],
+  "metrics": [
+    {
+      "value": "60%",
+      "label": {
+        "zh": "单证人工录入次数减少",
+        "en": "Fewer manual document-entry operations"
+      },
+      "detail": {
+        "zh": "由 5 次减少至 2 次",
+        "en": "Reduced from five operations to two"
+      }
+    },
+    {
+      "value": "约 1/3",
+      "label": {
+        "zh": "投标技术文件贡献比例",
+        "en": "Contribution to technical bid documentation"
+      },
+      "detail": {
+        "zh": "按方案内容占比估算",
+        "en": "Approximate share of proposal content"
+      }
+    },
+    {
+      "value": "约 15 天",
+      "label": {
+        "zh": "相关工程交付节点提前",
+        "en": "Relevant project delivery milestones ahead of plan"
+      },
+      "detail": {
+        "zh": "通过甘特图跟踪关键节点",
+        "en": "Key milestones tracked with Gantt charts"
+      }
+    }
+  ]
+}

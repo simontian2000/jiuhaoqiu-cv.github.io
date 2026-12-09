@@ -1,0 +1,24 @@
+{
+  "nav": {
+    "experience": "Experience",
+    "projects": "Projects",
+    "education": "Education",
+    "skills": "Skills"
+  },
+  "sections": {
+    "experience": "Experience",
+    "projects": "Selected Projects",
+    "education": "Education",
+    "skills": "Skills"
+  },
+  "labels": {
+    "print": "Print / Save PDF",
+    "viewProject": "View project repository",
+    "contributions": "Key Contributions",
+    "status": "Project Status",
+    "empty": "No public content yet",
+    "loading": "Loading profile…",
+    "error": "Unable to load content. Check the JSON paths and syntax.",
+    "footer": "NO.9 · Online CV"
+  }
+}

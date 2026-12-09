@@ -1,0 +1,222 @@
+[
+  {
+    "id": "automated-data-flow",
+    "order": 1,
+    "visible": true,
+    "category": {
+      "zh": "个人技术实践",
+      "en": "Personal Technical Practice"
+    },
+    "title": {
+      "zh": "自动化数据采集与信息分发",
+      "en": "Automated Data Collection & Distribution"
+    },
+    "period": "2026.11",
+    "summary": {
+      "zh": "利用 Python、GitHub Actions 与 Webhook 构建自动化信息采集与分发工作流，实践定时调度、RSS 解析、增量识别及自动推送。",
+      "en": "Built an automated information-collection and distribution workflow using Python, GitHub Actions and webhooks, practising scheduled execution, RSS parsing, incremental update detection and automated notifications."
+    },
+    "contributions": [
+      {
+        "zh": "配置周期性任务调度与自动执行流程。",
+        "en": "Configured scheduled jobs and automated execution."
+      },
+      {
+        "zh": "处理信息源解析、增量识别与消息推送。",
+        "en": "Implemented source parsing, incremental detection and message delivery."
+      }
+    ],
+    "status": {
+      "zh": "个人实践",
+      "en": "Personal practice"
+    },
+    "link": "https://github.com/simontian2000?tab=repositories",
+    "metrics": []
+  },
+  {
+    "id": "smart-sampling",
+    "order": 2,
+    "visible": true,
+    "category": {
+      "zh": "企业项目 · 方案设计",
+      "en": "Enterprise Project · Concept Design"
+    },
+    "title": {
+      "zh": "电力行业智慧仓储抽检方案",
+      "en": "Smart Warehouse Sampling for the Power Industry"
+    },
+    "period": "",
+    "summary": {
+      "zh": "针对人工选样可能被供应商提前布置合格样品、影响抽检真实性与合规性的问题，参与设计减少人为干预的自动化抽样思路。",
+      "en": "Addressed the risk that manually selected samples could be pre-positioned by suppliers, undermining sampling integrity and compliance. Contributed to a concept for reducing manual intervention in sample selection."
+    },
+    "contributions": [
+      {
+        "zh": "梳理人工选样流程及供应商提前准备样品的风险点。",
+        "en": "Mapped the manual sampling process and risks associated with supplier-prepared samples."
+      },
+      {
+        "zh": "提出 RFID 物料编码、随机抽样及自动化转运思路，并结合 AGV、机械手规划取样流程。",
+        "en": "Proposed RFID-based material identification, randomized sampling and automated transfer, with a conceptual AGV and robotic-arm workflow."
+      }
+    ],
+    "status": {
+      "zh": "方案讨论与前期设计；未形成可核验的上线运行结果。",
+      "en": "Preliminary design and discussion; no verified production deployment result."
+    },
+    "link": "",
+    "metrics": []
+  },
+  {
+    "id": "automated-warehouse",
+    "order": 3,
+    "visible": true,
+    "category": {
+      "zh": "企业项目 · 工程实施",
+      "en": "Enterprise Project · Implementation"
+    },
+    "title": {
+      "zh": "自动化立库项目实施",
+      "en": "Automated Storage System Implementation"
+    },
+    "period": "2023 — 2024",
+    "summary": {
+      "zh": "参与约 100–200 平方米自动化立库项目的现场实施与进度跟踪，配合施工及现场管理团队推进关键任务。",
+      "en": "Supported on-site implementation and schedule tracking for an automated storage project of approximately 100–200 m², coordinating with construction and site-management teams."
+    },
+    "contributions": [
+      {
+        "zh": "使用甘特图跟踪土建施工、设备安装及物料盘点等关键任务。",
+        "en": "Used Gantt charts to track civil works, equipment installation and material inventory tasks."
+      },
+      {
+        "zh": "开展设备物料盘点与施工安全检查，协助推动工程交付。",
+        "en": "Conducted equipment and material checks and construction-safety inspections to support delivery."
+      }
+    ],
+    "status": {
+      "zh": "项目按期交付，相关交付节点提前约半个月。",
+      "en": "Delivered on schedule, with relevant milestones completed approximately 15 days early."
+    },
+    "link": "",
+    "metrics": [
+      {
+        "value": "100–200 m²",
+        "label": {
+          "zh": "项目规模约值",
+          "en": "Approximate project area"
+        },
+        "detail": {
+          "zh": "用户提供的现场规模估算",
+          "en": "Approximate size based on the user's description"
+        }
+      },
+      {
+        "value": "约 15 天",
+        "label": {
+          "zh": "相关交付节点提前",
+          "en": "Relevant milestones completed early"
+        },
+        "detail": {
+          "zh": "甘特图跟踪项目关键任务",
+          "en": "Key tasks tracked using Gantt charts"
+        }
+      }
+    ]
+  },
+  {
+    "id": "engineering-bid",
+    "order": 4,
+    "visible": true,
+    "category": {
+      "zh": "企业项目 · 投标支持",
+      "en": "Enterprise Project · Bid Support"
+    },
+    "title": {
+      "zh": "亿元级工程项目投标技术文件",
+      "en": "Technical Documentation for a Large-scale Engineering Bid"
+    },
+    "period": "2023 — 2024",
+    "summary": {
+      "zh": "参与亿元级预算工程项目投标，负责部分技术文件编制及方案内容优化，相关项目最终中标。",
+      "en": "Contributed to a bid for an engineering project with a budget on the order of RMB 100 million, preparing technical documentation and improving proposal content. The relevant project was ultimately awarded."
+    },
+    "contributions": [
+      {
+        "zh": "承担约 1/3 投标方案内容的技术文件编制。",
+        "en": "Prepared technical documentation representing approximately one-third of the proposal content."
+      },
+      {
+        "zh": "完成 CAD 土建绘图、工程技术文件优化及投标书编制支持。",
+        "en": "Produced CAD civil drawings and supported engineering-document revisions and bid preparation."
+      }
+    ],
+    "status": {
+      "zh": "相关项目最终中标；个人贡献主要为技术文件与方案支持。",
+      "en": "The project was awarded; individual contribution focused on technical documentation and proposal support."
+    },
+    "link": "",
+    "metrics": [
+      {
+        "value": "约 1/3",
+        "label": {
+          "zh": "技术文件内容贡献比例",
+          "en": "Share of technical proposal content"
+        },
+        "detail": {
+          "zh": "按方案内容占比估算",
+          "en": "Approximate share of proposal content"
+        }
+      },
+      {
+        "value": "亿元级",
+        "label": {
+          "zh": "项目预算规模",
+          "en": "Project budget scale"
+        },
+        "detail": {
+          "zh": "项目整体预算，不代表个人负责金额",
+          "en": "Overall project budget, not an individually managed amount"
+        }
+      }
+    ]
+  },
+  {
+    "id": "terminal-model-flow",
+    "order": 5,
+    "visible": true,
+    "category": {
+      "zh": "企业项目 · 流程改善",
+      "en": "Enterprise Project · Process Improvement"
+    },
+    "title": {
+      "zh": "出口产品型号信息流转改善",
+      "en": "Export Product Model Information Flow Improvement"
+    },
+    "period": "2025 — 2026",
+    "summary": {
+      "zh": "针对出口申报过程中终端型号依赖人工查找照片、识别铭牌并录入，且内部研发代码与外部销售型号存在映射差异的问题，开展流程梳理与跨部门协调。",
+      "en": "Reviewed a process in which export product models were manually identified from device photos and nameplates, while internal R&D codes could differ from external sales models, creating mapping and entry risks."
+    },
+    "contributions": [
+      {
+        "zh": "梳理发票、指令号、服务器照片、铭牌型号及报关资料之间的信息流转流程。",
+        "en": "Mapped information flows across invoices, instruction numbers, server-hosted product photos, nameplate models and customs documents."
+      },
+      {
+        "zh": "组织或参与与终端、生产等部门的讨论，分析内部代码与外部销售型号的差异及人工录入风险。",
+        "en": "Organized or participated in discussions with terminal and production teams to analyse differences between internal codes and external sales models, as well as manual-entry risks."
+      },
+      {
+        "zh": "会后跟进终端部门系统建设进度及改善方案；离职前未完成最终系统落地验证。",
+        "en": "Followed up on system-development progress and improvement proposals; final implementation was not verified before departure."
+      }
+    ],
+    "status": {
+      "zh": "完成前期问题梳理与跨部门协调；后续系统进度未由本人跟进。",
+      "en": "Preliminary issue analysis and cross-functional coordination completed; subsequent system progress was not tracked by the contributor."
+    },
+    "link": "",
+    "metrics": []
+  }
+]

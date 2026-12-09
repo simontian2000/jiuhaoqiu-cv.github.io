@@ -1,0 +1,24 @@
+{
+  "nav": {
+    "experience": "工作经历",
+    "projects": "项目经历",
+    "education": "教育背景",
+    "skills": "专业技能"
+  },
+  "sections": {
+    "experience": "工作经历",
+    "projects": "项目经历",
+    "education": "教育背景",
+    "skills": "专业技能"
+  },
+  "labels": {
+    "print": "打印 / 保存 PDF",
+    "viewProject": "查看项目仓库",
+    "contributions": "主要工作",
+    "status": "项目状态",
+    "empty": "暂无公开内容",
+    "loading": "正在加载职业档案…",
+    "error": "内容加载失败，请检查 JSON 文件路径及格式。",
+    "footer": "九号球 · 在线职业档案"
+  }
+}

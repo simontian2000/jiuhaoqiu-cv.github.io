@@ -1,0 +1,112 @@
+[
+  {
+    "id": "zte-customs",
+    "order": 1,
+    "visible": true,
+    "company": {
+      "zh": "中兴通讯股份有限公司",
+      "en": "ZTE Corporation"
+    },
+    "position": {
+      "zh": "关务管理主管",
+      "en": "Customs Management Supervisor"
+    },
+    "period": "2025.07 — 2026.02",
+    "location": {
+      "zh": "中国 · 深圳",
+      "en": "Shenzhen, China"
+    },
+    "highlights": [
+      {
+        "title": {
+          "zh": "出口单证审核",
+          "en": "Export Documentation Review"
+        },
+        "description": {
+          "zh": "负责亚、非、欧多国出口单证审核，日常处理约 20–30 单；协调报关行、货代及业务部门，跟进暂时进出口及通关交付。",
+          "en": "Reviewed export documentation for markets in Asia, Africa and Europe, typically handling 20–30 declarations per working day; coordinated customs brokers, freight forwarders and business teams on temporary imports/exports and clearance delivery."
+        }
+      },
+      {
+        "title": {
+          "zh": "服务商协同与异常分析",
+          "en": "Service-provider Coordination & Exception Analysis"
+        },
+        "description": {
+          "zh": "复盘出口删改单记录，开展责任原因核查、异常分类与月度汇总，为服务商履约质量分析提供基础资料。",
+          "en": "Reviewed amendment and cancellation records, investigated causes, classified exceptions and prepared monthly summaries to support service-provider quality analysis."
+        }
+      },
+      {
+        "title": {
+          "zh": "流程优化",
+          "en": "Process Improvement"
+        },
+        "description": {
+          "zh": "优化审单进度看板；设计 Excel 单证联动模板，将人工录入由 5 次减至 2 次，减少 60%，并获其他经办人员复用。",
+          "en": "Improved a customs-review tracking dashboard and designed an Excel-linked documentation template, reducing manual entry operations from five to two (60%). The template was reused by other operators."
+        }
+      },
+      {
+        "title": {
+          "zh": "标准化建设",
+          "en": "Process Standardization"
+        },
+        "description": {
+          "zh": "独立编制多类关务业务 SOP，经审核后用于内部合规宣导。",
+          "en": "Authored customs operating procedures for internal compliance communication following review."
+        }
+      }
+    ]
+  },
+  {
+    "id": "keda-solutions",
+    "order": 2,
+    "visible": true,
+    "company": {
+      "zh": "科大智能物联（科大智联）",
+      "en": "Keda Intelligent IoT (Keda Zhili)"
+    },
+    "position": {
+      "zh": "解决方案实习生",
+      "en": "Solutions Intern"
+    },
+    "period": "2023 — 2024",
+    "location": {
+      "zh": "中国 · 合肥",
+      "en": "Hefei, China"
+    },
+    "highlights": [
+      {
+        "title": {
+          "zh": "工程项目投标支持",
+          "en": "Engineering Bid Support"
+        },
+        "description": {
+          "zh": "参与预算金额为亿元级的工程项目投标，承担约 1/3 投标方案内容的技术文件编制，完成 CAD 土建绘图及技术文件优化，相关项目最终中标。",
+          "en": "Supported bids for engineering projects with budgets on the order of RMB 100 million. Prepared technical documentation representing approximately one-third of proposal content, including CAD civil drawings and technical-document revisions. The relevant project was ultimately awarded."
+        }
+      },
+      {
+        "title": {
+          "zh": "智慧仓储方案设计",
+          "en": "Smart Warehousing Solution Design"
+        },
+        "description": {
+          "zh": "围绕电力行业物料抽检效率及合规风险，参与流程设计，提出 RFID 物料编码、随机抽样及自动化转运思路。",
+          "en": "Contributed to process design addressing sampling efficiency and compliance risks in power-industry material inspection; proposed RFID material identification, randomized sampling and automated transfer concepts."
+        }
+      },
+      {
+        "title": {
+          "zh": "自动化立库项目实施",
+          "en": "Automated Storage Project Delivery"
+        },
+        "description": {
+          "zh": "参与约 100–200 平方米自动化立库项目实施，通过甘特图跟踪土建施工、设备安装及物料盘点等关键任务，相关交付节点提前约半个月，项目按期交付。",
+          "en": "Supported implementation of an automated storage project of approximately 100–200 m². Tracked civil works, equipment installation and material-readiness milestones with Gantt charts; relevant delivery milestones were completed about 15 days early and the project was delivered on schedule."
+        }
+      }
+    ]
+  }
+]

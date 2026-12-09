@@ -1,0 +1,53 @@
+[
+  {
+    "id": "ustc",
+    "order": 1,
+    "visible": true,
+    "school": {
+      "zh": "中国科学技术大学",
+      "en": "University of Science and Technology of China (USTC)"
+    },
+    "degree": {
+      "zh": "硕士",
+      "en": "Master's Degree"
+    },
+    "major": {
+      "zh": "物流工程与管理",
+      "en": "Logistics Engineering and Management"
+    },
+    "period": "2022 — 2025",
+    "details": {
+      "zh": "研究方向：制造企业数字化与供应链韧性；基于 408 份样本开展实证分析。",
+      "en": "Research focus: manufacturing digitalization and supply chain resilience; empirical analysis based on 408 observations."
+    },
+    "achievements": [
+      {
+        "zh": "一等奖学金",
+        "en": "First-class Scholarship"
+      }
+    ]
+  },
+  {
+    "id": "jlu",
+    "order": 2,
+    "visible": true,
+    "school": {
+      "zh": "吉林大学",
+      "en": "Jilin University"
+    },
+    "degree": {
+      "zh": "双学士",
+      "en": "Dual Bachelor's Degrees"
+    },
+    "major": {
+      "zh": "物流管理、金融学",
+      "en": "Logistics Management and Finance"
+    },
+    "period": "2017 — 2021",
+    "details": {
+      "zh": "",
+      "en": ""
+    },
+    "achievements": []
+  }
+]
