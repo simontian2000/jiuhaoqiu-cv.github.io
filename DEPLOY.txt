@@ -1,13 +1,27 @@
-GitHub Pages 部署说明
+GitHub Pages 部署说明（模块化 V2.0）
 
-仓库：simontian2000/jiuhaoqiu-cv.github.io
-预期网址：https://simontian2000.github.io/jiuhaoqiu-cv.github.io/
+仓库：
+https://github.com/simontian2000/jiuhaoqiu-cv.github.io
 
-1. 将 index.html 和 .nojekyll 上传到仓库根目录。
-2. Commit changes 到 main 分支。
-3. 打开 Settings → Pages。
-4. Source 选择 Deploy from a branch。
-5. Branch 选择 main，目录选择 /(root)，点击 Save。
-6. 等待发布完成后打开预期网址。
+预期网站地址：
+https://simontian2000.github.io/jiuhaoqiu-cv.github.io/
 
-如果仓库尚未启用 Pages，请先完成第 3–5 步。
+一、上传文件
+1. 解压 ZIP。
+2. 将压缩包内 jiuhaoqiu-cv-v2 文件夹中的所有内容上传到 GitHub 仓库根目录。
+3. 必须保留 assets/css/style.css 和 assets/js/main.js 的目录层级。
+4. 不要只上传 index.html，否则页面样式和交互脚本无法加载。
+
+二、开启 GitHub Pages
+1. 打开仓库 Settings → Pages。
+2. Source 选择 Deploy from a branch。
+3. Branch 选择 main。
+4. Folder 选择 /(root)。
+5. 点击 Save，等待 GitHub Pages 完成部署。
+
+三、维护说明
+- 修改简历文字：编辑 index.html。
+- 修改样式：编辑 assets/css/style.css。
+- 修改语言切换或打印行为：编辑 assets/js/main.js。
+
+资源引用使用相对路径，适配该仓库的 GitHub Pages 项目子路径。

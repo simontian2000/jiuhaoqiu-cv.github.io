@@ -1,6 +1,6 @@
-# 九号球 / NO.9 — Personal CV
+# 九号球 / No.⑨ — Personal CV
 
-Minimal bilingual (Chinese / English) CV website for GitHub Pages.
+A minimal, bilingual (Chinese / English) CV website for GitHub Pages.
 
 ## Repository
 
@@ -10,18 +10,36 @@ Minimal bilingual (Chinese / English) CV website for GitHub Pages.
 
 `https://simontian2000.github.io/jiuhaoqiu-cv.github.io/`
 
+## Project structure
+
+```text
+jiuhaoqiu-cv/
+├── index.html
+├── assets/
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── main.js
+├── .nojekyll
+├── README.md
+└── DEPLOY.txt
+```
+
+## Where to edit
+
+- CV text and sections: `index.html`
+- Colors, typography, spacing, responsive layout and print styles: `assets/css/style.css`
+- Chinese / English switching and print button behavior: `assets/js/main.js`
+
 ## Deploy
 
-1. Open the repository: https://github.com/simontian2000/jiuhaoqiu-cv.github.io
-2. Upload `index.html` and `.nojekyll` to the repository root.
+1. Open https://github.com/simontian2000/jiuhaoqiu-cv.github.io
+2. Upload the contents of this package to the repository root, preserving the `assets/css/` and `assets/js/` folders.
 3. Commit the files to the `main` branch.
-4. In **Settings → Pages**, choose **Deploy from a branch**, branch `main`, folder `/(root)`.
-5. Wait for GitHub Pages to finish publishing.
+4. Open **Settings → Pages**.
+5. Choose **Deploy from a branch**, select `main` and `/(root)`, then save.
+6. Wait for GitHub Pages to finish publishing.
 
-The site includes:
-- Chinese and English language switching
-- Responsive layout for desktop and mobile
-- Browser print / Save as PDF
-- Public display identity: **九号球 / NO.9**
+The asset references are relative paths, so they work under the project-site subpath.
 
-No private phone number or personal email is published in this version.
+Public identity: **九号球 / No.⑨**.
