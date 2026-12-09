@@ -1,0 +1,13 @@
+GitHub Pages 部署说明
+
+仓库：simontian2000/jiuhaoqiu-cv.github.io
+预期网址：https://simontian2000.github.io/jiuhaoqiu-cv.github.io/
+
+1. 将 index.html 和 .nojekyll 上传到仓库根目录。
+2. Commit changes 到 main 分支。
+3. 打开 Settings → Pages。
+4. Source 选择 Deploy from a branch。
+5. Branch 选择 main，目录选择 /(root)，点击 Save。
+6. 等待发布完成后打开预期网址。
+
+如果仓库尚未启用 Pages，请先完成第 3–5 步。
