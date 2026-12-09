@@ -57,3 +57,22 @@
 - 最后一项后面不要加逗号。
 - 字符串中若包含双引号，需要写成 `\"`。
 - 编辑后检查 JSON 格式，再 Commit changes。
+
+## 8. 量化指标的中英文显示
+
+首页 `profile.json` 和项目 `projects.json` 中的指标 `value` 也必须使用双语对象，不能只写一个字符串。例如：
+
+```json
+{
+  "value": {
+    "zh": "约 15 天",
+    "en": "Approx. 15 days"
+  },
+  "label": {
+    "zh": "相关交付节点提前",
+    "en": "Relevant milestones completed early"
+  }
+}
+```
+
+这样切换到英文时，指标数字本身也会切换为英文表达。即使中英文数值写法相同，也建议保留 `zh` / `en` 两个字段。

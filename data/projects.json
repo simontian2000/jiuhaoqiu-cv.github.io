@@ -101,7 +101,10 @@
     "link": "",
     "metrics": [
       {
-        "value": "100–200 m²",
+        "value": {
+          "zh": "100–200 m²",
+          "en": "100–200 m²"
+        },
         "label": {
           "zh": "项目规模约值",
           "en": "Approximate project area"
@@ -112,7 +115,10 @@
         }
       },
       {
-        "value": "约 15 天",
+        "value": {
+          "zh": "约 15 天",
+          "en": "Approx. 15 days"
+        },
         "label": {
           "zh": "相关交付节点提前",
           "en": "Relevant milestones completed early"
@@ -158,7 +164,10 @@
     "link": "",
     "metrics": [
       {
-        "value": "约 1/3",
+        "value": {
+          "zh": "约 1/3",
+          "en": "Approx. 1/3"
+        },
         "label": {
           "zh": "技术文件内容贡献比例",
           "en": "Share of technical proposal content"
@@ -169,7 +178,10 @@
         }
       },
       {
-        "value": "亿元级",
+        "value": {
+          "zh": "亿元级",
+          "en": "RMB 100 million-level"
+        },
         "label": {
           "zh": "项目预算规模",
           "en": "Project budget scale"

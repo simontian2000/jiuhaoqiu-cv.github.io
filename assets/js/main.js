@@ -53,7 +53,7 @@ function renderMetrics(metrics = []) {
   if (!metrics.length) return "";
   return `<div class="metric-grid">${metrics.map(metric => `
     <div class="metric">
-      <strong>${escapeHTML(metric.value)}</strong>
+      <strong>${escapeHTML(localized(metric.value))}</strong>
       <span>${escapeHTML(localized(metric.label))}</span>
       ${metric.detail ? `<span>${escapeHTML(localized(metric.detail))}</span>` : ""}
     </div>`).join("")}</div>`;
@@ -109,7 +109,7 @@ function renderProjects(items) {
       ${(item.metrics || []).length ? `
         <div class="project-metrics">${item.metrics.map(metric => `
           <div class="project-metric">
-            <strong>${escapeHTML(metric.value)}</strong>
+            <strong>${escapeHTML(localized(metric.value))}</strong>
             <span>${escapeHTML(localized(metric.label))}</span>
             ${metric.detail ? `<span>${escapeHTML(localized(metric.detail))}</span>` : ""}
           </div>`).join("")}</div>
