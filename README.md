@@ -1,4 +1,4 @@
-# 九号球 / No.⑨ — Personal CV
+# 九号球 / NO.9 — Personal CV
 
 Minimal bilingual (Chinese / English) CV website for GitHub Pages.
 
@@ -22,6 +22,6 @@ The site includes:
 - Chinese and English language switching
 - Responsive layout for desktop and mobile
 - Browser print / Save as PDF
-- Public display identity: **九号球 / No.⑨**
+- Public display identity: **九号球 / NO.9**
 
 No private phone number or personal email is published in this version.
